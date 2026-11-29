@@ -4,7 +4,7 @@ A browser-only kanban board styled as a stage manager's "prompt book": three fix
 rehearsal, Cleared). Add a card to any column, edit its title and note, move it one column with Back or Advance,
 or delete it ("Strike"). Cards stay in this browser's localStorage; a fresh browser starts with three sample cards.
 
-Live: https://kanban-board.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://kanban-board.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 
